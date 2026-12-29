@@ -1279,6 +1279,10 @@ def _handle_request(req: dict[str, Any]) -> None:
 
 
 def main() -> None:
+    try:
+        _ensure_media_server()
+    except OSError:
+        pass
     for line in sys.stdin:
         line = line.strip()
         if not line:
