@@ -329,7 +329,7 @@ def _extract_rich_status(cc: Any) -> dict[str, Any]:
             "duration_sec": round(dur, 1) if dur is not None else None,
             "progress_percent": pct,
             "title": ms.title or meta.get("title"),
-            "subtitle": ms.subtitle or meta.get("subtitle"),
+            "subtitle": meta.get("subtitle"),
             "artist": ms.artist or meta.get("artist"),
             "album_name": ms.album_name or meta.get("albumName"),
             "album_artist": ms.album_artist or meta.get("albumArtist"),
